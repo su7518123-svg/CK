@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CK작업실 — 최찬규 영상 도서관</title>
+<meta name="description" content="영상 제작자 최찬규의 작업을 장르별로 모아둔 작업실. 단편영화, 다큐멘터리, 뉴스, 사진, 공모전, 작업 노트.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="draft-bar" id="draftBar" hidden>
+  관리자 페이지에서 수정 중인 초안을 보고 있어요.
+  <button id="draftOff">원본으로 보기</button>
+</div>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand"><span class="brand-mark">CK</span><span id="brandName">작업실</span></a>
+    <nav class="nav-links">
+      <a href="#works">작품</a>
+      <a href="#notes">작업 노트</a>
+      <a href="#projects">프로젝트</a>
+      <a href="#about">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero container">
+    <p class="eyebrow" id="heroEyebrow"></p>
+    <h1 id="heroTitle"></h1>
+    <p class="hero-sub" id="heroSub"></p>
+  </section>
+
+  <!-- 장르 탭 (상영관 바로가기) -->
+  <div class="tabs-wrap" id="works">
+    <div class="container">
+      <div class="tabs" id="tabs" role="tablist"></div>
+    </div>
+  </div>
+
+  <!-- 장르별 포스터 -->
+  <div class="container" id="halls"></div>
+
+  <section class="section container" id="notes">
+    <div class="section-head">
+      <h2>작업 노트</h2>
+      <p>만들면서 고민한 것들을 적어뒀어요.</p>
+    </div>
+    <div class="notes" id="noteList"></div>
+  </section>
+
+  <section class="section container" id="projects">
+    <div class="section-head">
+      <h2>지금 하고 있는 개인 프로젝트</h2>
+      <p>음악, 인스타그램, 웹까지 — 영상 밖에서 만들고 있는 작업이에요.</p>
+    </div>
+    <div class="projects" id="projectList"></div>
+  </section>
+
+  <section class="section container" id="about">
+    <div class="section-head">
+      <h2>소개</h2>
+    </div>
+    <div class="about" id="aboutBox"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span id="footerName">CK작업실</span>
+    <span id="footerEmail"></span>
+  </div>
+</footer>
+
+<!-- 상영 모달 -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-x" data-close aria-label="닫기">✕</button>
+    <div class="m-screen" id="mScreen"></div>
+    <div class="m-body">
+      <p class="m-meta" id="mMeta"></p>
+      <h3 id="mTitle"></h3>
+      <p class="m-desc" id="mDesc"></p>
+      <div class="m-links" id="mLinks"></div>
+      <div class="m-doc" id="mDoc"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
